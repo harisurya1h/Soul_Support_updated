@@ -1,0 +1,3 @@
+"""
+App placeholder — backend removed.
+"""
